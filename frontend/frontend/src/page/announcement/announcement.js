@@ -29,8 +29,8 @@ function Announcement() {
     <div className="navbar">
         <div className="navbar-left">
           <span className="nav-item" onClick={() => switchPage('Announcement')}>Announcement</span>
-          <span className="nav-item">Event</span>
-          <span className="nav-item">Team</span>
+          <span className="nav-item" onClick={() => switchPage('Event')}>Event</span>
+          <span className="nav-item" onClick={() => switchPage('Team')}>Team</span>
         </div>
         <div className="navbar-right">
           <button className="logout-btn">Logout</button>
