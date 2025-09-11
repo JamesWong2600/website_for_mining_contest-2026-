@@ -19,5 +19,7 @@ from django.urls import path
 from app import views
 
 urlpatterns = [
-    path('submit/', views.submit_form, name='submit_form'),
+    #path('submit/', views.submit_form, name='submit_form'),
+	path('login/', views.login, name='login'),
+    path('register/', views.register, name='register'),
 ]

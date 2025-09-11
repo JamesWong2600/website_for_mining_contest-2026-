@@ -1,7 +1,9 @@
 import './App.css';
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 function App() {
+  const navigate = useNavigate();
   const [isLogin, setIsLogin] = useState(true);
   const [formData, setFormData] = useState({
     username: '',
@@ -31,13 +33,13 @@ function App() {
     try {
       const response = await fetch(url, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
       
       const data = await response.json();
       setMessage(data.message);
       console.log(data.message);
+      navigate('/Main');
     } catch (error) {
       setMessage('Error connecting to server');
     }

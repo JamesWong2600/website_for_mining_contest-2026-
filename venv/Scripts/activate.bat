@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=C:\project\mining_contest_website_django\venv
+set VIRTUAL_ENV=C:\project\website_for_mining_contest-2026-\venv
 
 if not defined PROMPT set PROMPT=$P$G
 
